@@ -6,22 +6,22 @@ An offline-first Android weather app built with Kotlin and Jetpack Compose, with
 
 <table width="100%">
   <tr>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa1.png" width="100%" alt="Screenshot 1"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex3.png" width="100%" alt="Screenshot 2"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa2.png" width="100%" alt="Screenshot 3"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex1.png" width="100%" alt="Screenshot 4"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa1.png" width="100%" alt="Screenshot 1"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex3.png" width="100%" alt="Screenshot 2"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa2.png" width="100%" alt="Screenshot 3"></td>
   </tr>
   <tr>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa3.png" width="100%" alt="Screenshot 5"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex2.png" width="100%" alt="Screenshot 6"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa5.png" width="100%" alt="Screenshot 7"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa6.png" width="100%" alt="Screenshot 8"></td>
+    <td colspan="3"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex1.png" width="100%" alt="Screenshot 4"></td>
   </tr>
   <tr>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa8.png" width="100%" alt="Screenshot 9"></td>
-    <td width="25%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa7.png" width="100%" alt="Screenshot 10"></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa3.png" width="100%" alt="Screenshot 5"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/waex2.png" width="100%" alt="Screenshot 6"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa5.png" width="100%" alt="Screenshot 7"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa6.png" width="100%" alt="Screenshot 8"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa8.png" width="100%" alt="Screenshot 9"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/androidwithabhishek/ABHISHEK-GUPTA-PORTFOLIO/main/assets/images/projects/weather-app/wa7.png" width="100%" alt="Screenshot 10"></td>
   </tr>
 </table>
 
